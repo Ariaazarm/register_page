@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap" rel="stylesheet" />
+    <title>register page</title>
+    <style>
+        body {
+            font-family: 'Vazirmatn', Tahoma, Arial, sans-serif;
+            background-color: #AF8F6F;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            direction: rtl;
+        }
+        .container {
+            background-color: #FAF7F3;
+            padding: 20px;
+            border-radius: 8px;
+            width: 320px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+            color: rgb(65, 44, 44);
+            text-align: center;
+        }
+        h2 {
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        label {
+            display: block;
+            text-align: right;
+            margin: 10px 0 5px;
+            font-weight: 500;
+            font-size: 14px;
+        }
+        input {
+            width: 100%;
+            padding: 8px;
+            border: none;
+            border-radius: 4px;
+            font-size: 14px;
+            box-sizing: border-box;
+        }
+        button {
+            margin-top: 15px;
+            width: 100%;
+            padding: 10px;
+            background-color: #A79277;
+            border: none;
+            border-radius: 4px;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            font-weight: 700;
+            transition: background-color 0.3s ease;
+        }
+        button:hover {
+            background-color: #000;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <form>
+            <h2>register</h2>
+            <label for="email">email</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="password">password</label>
+            <input type="password" id="password" name="password" required />
+
+            <label for="confirm">password</label>
+            <input type="password" id="confirm" name="confirm" required />
+
+            <label for="phone">mobile</label>
+            <input type="tel" id="phone" name="phone" required />
+
+            <button type="submit">register</button>
+        </form>
+    </div>
+</body>
+</html>
